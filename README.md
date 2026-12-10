@@ -1,4 +1,4 @@
-# Engineer Portfolio
+# My Portfolio
 
 React + TypeScript + Vite + Tailwind CSS + Framer Motion + Lucide.
 
@@ -23,3 +23,5 @@ Everything lives in `src/data.ts` (links, projects, skills, certifications, educ
 
 ## Accessibility & performance
 Semantic landmarks, skip link, visible focus, alt text, WebP portrait with JPEG fallback, `prefers-reduced-motion` respected.
+=======
+
